@@ -1,0 +1,157 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.mocklocation"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+9        android:targetSdkVersion="34" />
+10
+11    <!-- 定位相关 -->
+12    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+12-->/workspace/MockLocationApp/app/src/main/AndroidManifest.xml:5:5-79
+12-->/workspace/MockLocationApp/app/src/main/AndroidManifest.xml:5:22-76
+13    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+13-->/workspace/MockLocationApp/app/src/main/AndroidManifest.xml:6:5-81
+13-->/workspace/MockLocationApp/app/src/main/AndroidManifest.xml:6:22-78
+14    <uses-permission android:name="android.permission.ACCESS_BACKGROUND_LOCATION" />
+14-->/workspace/MockLocationApp/app/src/main/AndroidManifest.xml:7:5-85
+14-->/workspace/MockLocationApp/app/src/main/AndroidManifest.xml:7:22-82
+15    <!-- 模拟定位（signature 级，需开发者在开发者选项中授权本 APP） -->
+16    <uses-permission android:name="android.permission.ACCESS_MOCK_LOCATION" />
+16-->/workspace/MockLocationApp/app/src/main/AndroidManifest.xml:9:5-79
+16-->/workspace/MockLocationApp/app/src/main/AndroidManifest.xml:9:22-76
+17    <!-- 前台服务（持续推送位置） -->
+18    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+18-->/workspace/MockLocationApp/app/src/main/AndroidManifest.xml:11:5-77
+18-->/workspace/MockLocationApp/app/src/main/AndroidManifest.xml:11:22-74
+19    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_LOCATION" />
+19-->/workspace/MockLocationApp/app/src/main/AndroidManifest.xml:12:5-86
+19-->/workspace/MockLocationApp/app/src/main/AndroidManifest.xml:12:22-83
+20    <!-- 悬浮窗（可选，用于权限提示） -->
+21    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+21-->/workspace/MockLocationApp/app/src/main/AndroidManifest.xml:14:5-78
+21-->/workspace/MockLocationApp/app/src/main/AndroidManifest.xml:14:22-75
+22
+23    <permission
+23-->[androidx.core:core:1.12.0] /root/.gradle/caches/transforms-4/522d270e8eb5a419c6661a11d9d5edfb/transformed/core-1.12.0/AndroidManifest.xml:22:5-24:47
+24        android:name="com.example.mocklocation.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+24-->[androidx.core:core:1.12.0] /root/.gradle/caches/transforms-4/522d270e8eb5a419c6661a11d9d5edfb/transformed/core-1.12.0/AndroidManifest.xml:23:9-81
+25        android:protectionLevel="signature" />
+25-->[androidx.core:core:1.12.0] /root/.gradle/caches/transforms-4/522d270e8eb5a419c6661a11d9d5edfb/transformed/core-1.12.0/AndroidManifest.xml:24:9-44
+26
+27    <uses-permission android:name="com.example.mocklocation.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+27-->[androidx.core:core:1.12.0] /root/.gradle/caches/transforms-4/522d270e8eb5a419c6661a11d9d5edfb/transformed/core-1.12.0/AndroidManifest.xml:26:5-97
+27-->[androidx.core:core:1.12.0] /root/.gradle/caches/transforms-4/522d270e8eb5a419c6661a11d9d5edfb/transformed/core-1.12.0/AndroidManifest.xml:26:22-94
+28
+29    <application
+29-->/workspace/MockLocationApp/app/src/main/AndroidManifest.xml:16:5-36:19
+30        android:allowBackup="true"
+30-->/workspace/MockLocationApp/app/src/main/AndroidManifest.xml:17:9-35
+31        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+31-->[androidx.core:core:1.12.0] /root/.gradle/caches/transforms-4/522d270e8eb5a419c6661a11d9d5edfb/transformed/core-1.12.0/AndroidManifest.xml:28:18-86
+32        android:debuggable="true"
+33        android:extractNativeLibs="false"
+34        android:icon="@mipmap/ic_launcher"
+34-->/workspace/MockLocationApp/app/src/main/AndroidManifest.xml:19:9-43
+35        android:label="模拟定位"
+35-->/workspace/MockLocationApp/app/src/main/AndroidManifest.xml:18:9-29
+36        android:theme="@style/Theme.Material3.DayNight.NoActionBar" >
+36-->/workspace/MockLocationApp/app/src/main/AndroidManifest.xml:20:9-68
+37        <activity
+37-->/workspace/MockLocationApp/app/src/main/AndroidManifest.xml:22:9-29:20
+38            android:name="com.example.mocklocation.MainActivity"
+38-->/workspace/MockLocationApp/app/src/main/AndroidManifest.xml:23:13-41
+39            android:exported="true" >
+39-->/workspace/MockLocationApp/app/src/main/AndroidManifest.xml:24:13-36
+40            <intent-filter>
+40-->/workspace/MockLocationApp/app/src/main/AndroidManifest.xml:25:13-28:29
+41                <action android:name="android.intent.action.MAIN" />
+41-->/workspace/MockLocationApp/app/src/main/AndroidManifest.xml:26:17-69
+41-->/workspace/MockLocationApp/app/src/main/AndroidManifest.xml:26:25-66
+42
+43                <category android:name="android.intent.category.LAUNCHER" />
+43-->/workspace/MockLocationApp/app/src/main/AndroidManifest.xml:27:17-77
+43-->/workspace/MockLocationApp/app/src/main/AndroidManifest.xml:27:27-74
+44            </intent-filter>
+45        </activity>
+46
+47        <!-- 虚拟定位核心前台服务 -->
+48        <service
+48-->/workspace/MockLocationApp/app/src/main/AndroidManifest.xml:32:9-35:56
+49            android:name="com.example.mocklocation.MockLocationService"
+49-->/workspace/MockLocationApp/app/src/main/AndroidManifest.xml:33:13-48
+50            android:exported="false"
+50-->/workspace/MockLocationApp/app/src/main/AndroidManifest.xml:34:13-37
+51            android:foregroundServiceType="location" />
+51-->/workspace/MockLocationApp/app/src/main/AndroidManifest.xml:35:13-53
+52
+53        <provider
+53-->[androidx.emoji2:emoji2:1.2.0] /root/.gradle/caches/transforms-4/4ce51427e227600fecb17c3c2ed4fb9c/transformed/emoji2-1.2.0/AndroidManifest.xml:24:9-32:20
+54            android:name="androidx.startup.InitializationProvider"
+54-->[androidx.emoji2:emoji2:1.2.0] /root/.gradle/caches/transforms-4/4ce51427e227600fecb17c3c2ed4fb9c/transformed/emoji2-1.2.0/AndroidManifest.xml:25:13-67
+55            android:authorities="com.example.mocklocation.androidx-startup"
+55-->[androidx.emoji2:emoji2:1.2.0] /root/.gradle/caches/transforms-4/4ce51427e227600fecb17c3c2ed4fb9c/transformed/emoji2-1.2.0/AndroidManifest.xml:26:13-68
+56            android:exported="false" >
+56-->[androidx.emoji2:emoji2:1.2.0] /root/.gradle/caches/transforms-4/4ce51427e227600fecb17c3c2ed4fb9c/transformed/emoji2-1.2.0/AndroidManifest.xml:27:13-37
+57            <meta-data
+57-->[androidx.emoji2:emoji2:1.2.0] /root/.gradle/caches/transforms-4/4ce51427e227600fecb17c3c2ed4fb9c/transformed/emoji2-1.2.0/AndroidManifest.xml:29:13-31:52
+58                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+58-->[androidx.emoji2:emoji2:1.2.0] /root/.gradle/caches/transforms-4/4ce51427e227600fecb17c3c2ed4fb9c/transformed/emoji2-1.2.0/AndroidManifest.xml:30:17-75
+59                android:value="androidx.startup" />
+59-->[androidx.emoji2:emoji2:1.2.0] /root/.gradle/caches/transforms-4/4ce51427e227600fecb17c3c2ed4fb9c/transformed/emoji2-1.2.0/AndroidManifest.xml:31:17-49
+60            <meta-data
+60-->[androidx.lifecycle:lifecycle-process:2.6.1] /root/.gradle/caches/transforms-4/082847cd9906b2ca4cacca2721407f91/transformed/lifecycle-process-2.6.1/AndroidManifest.xml:29:13-31:52
+61                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+61-->[androidx.lifecycle:lifecycle-process:2.6.1] /root/.gradle/caches/transforms-4/082847cd9906b2ca4cacca2721407f91/transformed/lifecycle-process-2.6.1/AndroidManifest.xml:30:17-78
+62                android:value="androidx.startup" />
+62-->[androidx.lifecycle:lifecycle-process:2.6.1] /root/.gradle/caches/transforms-4/082847cd9906b2ca4cacca2721407f91/transformed/lifecycle-process-2.6.1/AndroidManifest.xml:31:17-49
+63            <meta-data
+63-->[androidx.profileinstaller:profileinstaller:1.3.0] /root/.gradle/caches/transforms-4/11ebe01246d7a8d94dde9e71ed2babc3/transformed/profileinstaller-1.3.0/AndroidManifest.xml:29:13-31:52
+64                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+64-->[androidx.profileinstaller:profileinstaller:1.3.0] /root/.gradle/caches/transforms-4/11ebe01246d7a8d94dde9e71ed2babc3/transformed/profileinstaller-1.3.0/AndroidManifest.xml:30:17-85
+65                android:value="androidx.startup" />
+65-->[androidx.profileinstaller:profileinstaller:1.3.0] /root/.gradle/caches/transforms-4/11ebe01246d7a8d94dde9e71ed2babc3/transformed/profileinstaller-1.3.0/AndroidManifest.xml:31:17-49
+66        </provider>
+67
+68        <receiver
+68-->[androidx.profileinstaller:profileinstaller:1.3.0] /root/.gradle/caches/transforms-4/11ebe01246d7a8d94dde9e71ed2babc3/transformed/profileinstaller-1.3.0/AndroidManifest.xml:34:9-52:20
+69            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+69-->[androidx.profileinstaller:profileinstaller:1.3.0] /root/.gradle/caches/transforms-4/11ebe01246d7a8d94dde9e71ed2babc3/transformed/profileinstaller-1.3.0/AndroidManifest.xml:35:13-76
+70            android:directBootAware="false"
+70-->[androidx.profileinstaller:profileinstaller:1.3.0] /root/.gradle/caches/transforms-4/11ebe01246d7a8d94dde9e71ed2babc3/transformed/profileinstaller-1.3.0/AndroidManifest.xml:36:13-44
+71            android:enabled="true"
+71-->[androidx.profileinstaller:profileinstaller:1.3.0] /root/.gradle/caches/transforms-4/11ebe01246d7a8d94dde9e71ed2babc3/transformed/profileinstaller-1.3.0/AndroidManifest.xml:37:13-35
+72            android:exported="true"
+72-->[androidx.profileinstaller:profileinstaller:1.3.0] /root/.gradle/caches/transforms-4/11ebe01246d7a8d94dde9e71ed2babc3/transformed/profileinstaller-1.3.0/AndroidManifest.xml:38:13-36
+73            android:permission="android.permission.DUMP" >
+73-->[androidx.profileinstaller:profileinstaller:1.3.0] /root/.gradle/caches/transforms-4/11ebe01246d7a8d94dde9e71ed2babc3/transformed/profileinstaller-1.3.0/AndroidManifest.xml:39:13-57
+74            <intent-filter>
+74-->[androidx.profileinstaller:profileinstaller:1.3.0] /root/.gradle/caches/transforms-4/11ebe01246d7a8d94dde9e71ed2babc3/transformed/profileinstaller-1.3.0/AndroidManifest.xml:40:13-42:29
+75                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+75-->[androidx.profileinstaller:profileinstaller:1.3.0] /root/.gradle/caches/transforms-4/11ebe01246d7a8d94dde9e71ed2babc3/transformed/profileinstaller-1.3.0/AndroidManifest.xml:41:17-91
+75-->[androidx.profileinstaller:profileinstaller:1.3.0] /root/.gradle/caches/transforms-4/11ebe01246d7a8d94dde9e71ed2babc3/transformed/profileinstaller-1.3.0/AndroidManifest.xml:41:25-88
+76            </intent-filter>
+77            <intent-filter>
+77-->[androidx.profileinstaller:profileinstaller:1.3.0] /root/.gradle/caches/transforms-4/11ebe01246d7a8d94dde9e71ed2babc3/transformed/profileinstaller-1.3.0/AndroidManifest.xml:43:13-45:29
+78                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+78-->[androidx.profileinstaller:profileinstaller:1.3.0] /root/.gradle/caches/transforms-4/11ebe01246d7a8d94dde9e71ed2babc3/transformed/profileinstaller-1.3.0/AndroidManifest.xml:44:17-85
+78-->[androidx.profileinstaller:profileinstaller:1.3.0] /root/.gradle/caches/transforms-4/11ebe01246d7a8d94dde9e71ed2babc3/transformed/profileinstaller-1.3.0/AndroidManifest.xml:44:25-82
+79            </intent-filter>
+80            <intent-filter>
+80-->[androidx.profileinstaller:profileinstaller:1.3.0] /root/.gradle/caches/transforms-4/11ebe01246d7a8d94dde9e71ed2babc3/transformed/profileinstaller-1.3.0/AndroidManifest.xml:46:13-48:29
+81                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+81-->[androidx.profileinstaller:profileinstaller:1.3.0] /root/.gradle/caches/transforms-4/11ebe01246d7a8d94dde9e71ed2babc3/transformed/profileinstaller-1.3.0/AndroidManifest.xml:47:17-88
+81-->[androidx.profileinstaller:profileinstaller:1.3.0] /root/.gradle/caches/transforms-4/11ebe01246d7a8d94dde9e71ed2babc3/transformed/profileinstaller-1.3.0/AndroidManifest.xml:47:25-85
+82            </intent-filter>
+83            <intent-filter>
+83-->[androidx.profileinstaller:profileinstaller:1.3.0] /root/.gradle/caches/transforms-4/11ebe01246d7a8d94dde9e71ed2babc3/transformed/profileinstaller-1.3.0/AndroidManifest.xml:49:13-51:29
+84                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+84-->[androidx.profileinstaller:profileinstaller:1.3.0] /root/.gradle/caches/transforms-4/11ebe01246d7a8d94dde9e71ed2babc3/transformed/profileinstaller-1.3.0/AndroidManifest.xml:50:17-95
+84-->[androidx.profileinstaller:profileinstaller:1.3.0] /root/.gradle/caches/transforms-4/11ebe01246d7a8d94dde9e71ed2babc3/transformed/profileinstaller-1.3.0/AndroidManifest.xml:50:25-92
+85            </intent-filter>
+86        </receiver>
+87    </application>
+88
+89</manifest>
