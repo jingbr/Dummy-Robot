@@ -1,0 +1,21 @@
+R_DEF: Internal format may change without notice
+local
+drawable ic_launcher_background
+drawable ic_launcher_foreground
+id cityBeijing
+id cityGuangzhou
+id cityNewYork
+id cityShanghai
+id cityTokyo
+id coordBd09
+id coordGcj02
+id coordWgs84
+id latInput
+id lonInput
+id openDevSettingsBtn
+id startBtn
+id statusText
+id stopBtn
+layout activity_main
+mipmap ic_launcher
+string app_name
