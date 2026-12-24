@@ -12,40 +12,49 @@
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="手动输入经纬度模拟定位"
-            android:textSize="22sp"
+            android:text="模拟定位（逆向参考 GoGoGo）"
+            android:textSize="20sp"
             android:textStyle="bold"
-            android:paddingBottom="16dp" />
-
-        <com.google.android.material.textfield.TextInputLayout
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:hint="纬度 (Latitude)，如 39.9042">
-            <com.google.android.material.textfield.TextInputEditText
-                android:id="@+id/latInput"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:inputType="numberSigned|numberDecimal" />
-        </com.google.android.material.textfield.TextInputLayout>
-
-        <com.google.android.material.textfield.TextInputLayout
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="8dp"
-            android:hint="经度 (Longitude)，如 116.4074">
-            <com.google.android.material.textfield.TextInputEditText
-                android:id="@+id/lonInput"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:inputType="numberSigned|numberDecimal" />
-        </com.google.android.material.textfield.TextInputLayout>
+            android:paddingBottom="8dp" />
 
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="快捷城市："
+            android:text="坐标系："
+            android:paddingBottom="4dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:weightSum="3">
+            <Button android:id="@+id/coordBd09" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="百度BD09" android:textSize="12sp" />
+            <Button android:id="@+id/coordGcj02" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="高德GCJ02" android:textSize="12sp" />
+            <Button android:id="@+id/coordWgs84" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="WGS84" android:textSize="12sp" />
+        </LinearLayout>
+
+        <EditText
+            android:id="@+id/latInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="纬度 Latitude，如 39.914889"
+            android:inputType="numberSigned|numberDecimal"
+            android:layout_marginTop="8dp" />
+
+        <EditText
+            android:id="@+id/lonInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="经度 Longitude，如 116.403874"
+            android:inputType="numberSigned|numberDecimal"
+            android:layout_marginTop="8dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="快捷城市（自动填入坐标）："
             android:layout_marginTop="16dp"
-            android:paddingBottom="8dp" />
+            android:paddingBottom="4dp" />
 
         <LinearLayout
             android:layout_width="match_parent"
@@ -63,8 +72,8 @@
             android:id="@+id/openDevSettingsBtn"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="16dp"
-            android:text="打开开发者选项设置" />
+            android:layout_marginTop="12dp"
+            android:text="① 打开开发者选项，把本APP设为模拟位置应用" />
 
         <LinearLayout
             android:layout_width="match_parent"
@@ -78,7 +87,7 @@
                 android:layout_weight="1"
                 android:layout_marginEnd="8dp"
                 android:backgroundTint="#4CAF50"
-                android:text="开启模拟定位" />
+                android:text="② 开启模拟定位" />
             <Button
                 android:id="@+id/stopBtn"
                 android:layout_width="0dp"
@@ -86,7 +95,7 @@
                 android:layout_weight="1"
                 android:enabled="false"
                 android:backgroundTint="#F44336"
-                android:text="关闭模拟定位" />
+                android:text="③ 关闭模拟定位" />
         </LinearLayout>
 
         <TextView
@@ -95,7 +104,7 @@
             android:layout_height="wrap_content"
             android:layout_marginTop="16dp"
             android:text="状态：未开启"
-            android:textSize="16sp" />
+            android:textSize="15sp" />
 
     </LinearLayout>
 </ScrollView>
