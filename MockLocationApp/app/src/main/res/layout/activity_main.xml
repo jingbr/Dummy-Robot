@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="手动输入经纬度模拟定位"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:paddingBottom="16dp" />
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="纬度 (Latitude)，如 39.9042">
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/latInput"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="numberSigned|numberDecimal" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:hint="经度 (Longitude)，如 116.4074">
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/lonInput"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="numberSigned|numberDecimal" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="快捷城市："
+            android:layout_marginTop="16dp"
+            android:paddingBottom="8dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:weightSum="5">
+            <Button android:id="@+id/cityBeijing" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="北京" android:textSize="12sp" />
+            <Button android:id="@+id/cityShanghai" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="上海" android:textSize="12sp" />
+            <Button android:id="@+id/cityGuangzhou" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="广州" android:textSize="12sp" />
+            <Button android:id="@+id/cityNewYork" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="纽约" android:textSize="12sp" />
+            <Button android:id="@+id/cityTokyo" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="东京" android:textSize="12sp" />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/openDevSettingsBtn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="打开开发者选项设置" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="8dp">
+            <Button
+                android:id="@+id/startBtn"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginEnd="8dp"
+                android:backgroundTint="#4CAF50"
+                android:text="开启模拟定位" />
+            <Button
+                android:id="@+id/stopBtn"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:enabled="false"
+                android:backgroundTint="#F44336"
+                android:text="关闭模拟定位" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/statusText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="状态：未开启"
+            android:textSize="16sp" />
+
+    </LinearLayout>
+</ScrollView>
